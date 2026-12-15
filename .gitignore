@@ -1,0 +1,10 @@
+# App source: installed packages and build output stay out of git
+ascend-app/node_modules/
+ascend-app/dist/
+ascend-app/.expo/
+ascend-app/web-build/
+*.log
+
+# Local copies, not part of the site
+ascend-iphone-app/
+ascend-iphone-app.zip
